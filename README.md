@@ -700,3 +700,5 @@ This repository now includes a comprehensive framework for ensuring compliance w
 - **[Entities and Timeline](evidence/sa_ai_legislation_compliance/entities_and_timeline.json)**: Key entities and a timeline of legislative and communicative events.
 - **[Compliance Deadline Tracker](tools/compliance_deadline_tracker.py)**: A tool to track and report on upcoming legal deadlines.
 - **[AI Fraud Detector](tools/ai_fraud_detector.py)**: A tool to detect AI-enabled fraud patterns.
+
+<!-- Declarative environment verification -->
